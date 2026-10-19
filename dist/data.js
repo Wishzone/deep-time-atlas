@@ -1,0 +1,85 @@
+/* Dates are approximate years before the present. Geologic boundaries: ICS v2024/12. */
+window.DEEP_TIME_DATA = {
+  events: [
+    { id: 'big-bang', yearsAgo: 13800000000, date: '约 138 亿年前', title: '宇宙大爆炸', era: '宇宙的开端', category: 'cosmos', symbol: '✦', summary: '宇宙从极热、极密的早期状态开始膨胀。', detail: '大爆炸描述的是空间本身的膨胀与冷却，并不是物质在既有空间中从某个中心爆炸。约 138 亿年，是目前对宇宙年龄的估计。', fact: '此时还没有恒星、行星，也没有原子。', source: 'https://science.nasa.gov/universe/overview/' },
+    { id: 'first-atoms', yearsAgo: 13799620000, date: '大爆炸后约 38 万年', title: '宇宙第一次变得透明', era: '复合时期', category: 'cosmos', symbol: '◎', summary: '电子与原子核结合，光得以自由穿行。', detail: '宇宙冷却到足以形成中性原子。这一时期留下的光，经过宇宙膨胀被拉长波长，成为今天可以观测到的宇宙微波背景。', fact: '我们仍能接收到早期宇宙的这束“余晖”。', source: 'https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-big-bang/' },
+    { id: 'first-stars', yearsAgo: 13500000000, date: '大爆炸后数亿年', title: '第一批恒星点亮', era: '宇宙黎明', category: 'cosmos', symbol: '✧', summary: '引力把气体聚集成恒星，宇宙迎来星光。', detail: '第一批恒星出现的精确时间仍在研究中。恒星内部的核聚变，以及后来的恒星演化，逐渐制造出构成岩石与生命的许多较重元素。', fact: '时间轴位置取示意值，不表示精确的诞生日期。', source: 'https://www.jpl.nasa.gov/go/astronomy-and-physics/science/' },
+    { id: 'solar-system', yearsAgo: 4600000000, date: '约 46 亿年前', title: '太阳系开始形成', era: '太阳系诞生', category: 'cosmos', symbol: '☉', summary: '年轻太阳周围的气体与尘埃逐渐聚集成行星。', detail: '太阳系形成于约 46 亿年前。行星不是瞬间出现的，而是在年轻太阳周围的盘状物质中，通过碰撞与吸积逐步长大。', fact: '地球诞生前，宇宙已经走过约三分之二的历史。', source: 'https://science.nasa.gov/exoplanets/what-is-the-universe/' },
+    { id: 'earth-born', yearsAgo: 4540000000, date: '约 45.4 亿年前', title: '地球诞生', era: '冥古宙', category: 'earth', symbol: '◉', summary: '岩石碎块不断碰撞，一颗年轻行星逐渐成形。', detail: '利用地球和陨石中的放射性同位素，科学家估计地球年龄约为 45.4 亿年。这个数值有测年不确定性，也不意味着地球在某一天突然形成。', fact: '地球年龄的不确定性小于约 1%。', source: 'https://pubs.usgs.gov/gip/geotime/age.html' },
+    { id: 'moon-born', yearsAgo: 4500000000, date: '约 45 亿年前', title: '月球形成', era: '冥古宙', category: 'earth', symbol: '◒', summary: '一次或多次巨大撞击，可能孕育了月球。', detail: '主流模型认为，年轻地球受到巨大撞击后，抛出的物质形成了月球。撞击的具体过程和精确时间，仍是行星科学的研究问题。', fact: '月球保存了许多地球上早已被改造的古老记录。', source: 'https://science.nasa.gov/moon/formation/' },
+    { id: 'early-life', yearsAgo: 3500000000, date: '至少约 35 亿年前', title: '生命留下痕迹', era: '太古宙', category: 'life', symbol: '◌', summary: '微生物构成的世界，留下叠层石等早期记录。', detail: '约 35 亿年前的叠层石记录了微生物活动；约 37 亿年前的岩石中，也发现了被解释为生命活动的化学信号。最早证据不等于生命真正起源的时刻，年代更早的证据仍有争论。', fact: '“生命何时起源”还没有一个精确答案。', source: 'https://naturalhistory.si.edu/education/teaching-resources/life-science/early-life-earth-animal-origins' },
+    { id: 'great-oxidation', yearsAgo: 2400000000, date: '约 24 亿年前开始', title: '大氧化事件', era: '古元古代', category: 'life', symbol: '⊕', summary: '微生物制造的氧气开始在大气中持续积累。', detail: '产氧光合作用在更早时期已经出现。约 24 亿年前，氧气开始改变大气与海洋化学环境；这个转变跨越很长时间，并没有立即带来今天的氧浓度。', fact: '生命不仅适应地球，也会改造地球。', source: 'https://astrobiology.nasa.gov/news/whiffs-and-the-rise-of-oxygen/' },
+    { id: 'huronian', yearsAgo: 2400000000, date: '约 24 亿—21 亿年前', title: '休伦冰期群', era: '古元古代', category: 'ice', symbol: '❄', summary: '地球经历了一组非常古老的广泛冰川事件。', detail: '休伦冰期群概括了古元古代多次冰川作用。它与早期大气氧化在时间上相近，冰进之间存在较温暖的阶段；冰川范围及驱动机制仍需结合地质证据研究。', fact: '这是一段冰川活动时期，并非三亿年始终同样寒冷。', source: 'https://content-drupal.climate.gov/news-features/climate-qa/whats-coldest-earths-ever-been' },
+    { id: 'sturtian', yearsAgo: 717000000, date: '约 7.17 亿—6.60 亿年前', title: '斯图尔特冰期', era: '成冰纪', category: 'ice', symbol: '❄', summary: '冰川抵达低纬度，“雪球地球”进入漫长阶段。', detail: '成冰纪的斯图尔特冰期，是地球历史上规模极大的冰川事件之一。低纬度冰川沉积支持“雪球地球”模型；冰盖覆盖方式与开放海水的范围仍有研究讨论。', fact: '这一冰川事件大约持续了五千多万年。', source: 'https://doi.org/10.1126/sciadv.1600983' },
+    { id: 'marinoan', yearsAgo: 650000000, date: '约 6.50 亿—6.35 亿年前', title: '马里诺冰期', era: '成冰纪', category: 'ice', symbol: '❄', summary: '又一次极端冰封之后，地球进入埃迪卡拉纪。', detail: '马里诺冰期是成冰纪第二次主要的“雪球地球”事件。终止时间约为 6.35 亿年前，开始时间比结束时间更不确定；图中起点采用约 6.50 亿年前的概略值。', fact: '“成冰纪”不是一次持续不间断的冰封。', source: 'https://doi.org/10.1126/sciadv.1600983' },
+    { id: 'ediacaran-life', yearsAgo: 580000000, date: '约 5.80 亿年前', title: '复杂生命铺满海底', era: '埃迪卡拉纪', category: 'life', symbol: '✺', summary: '叶片、羽毛与带状的奇异生命繁盛起来。', detail: '埃迪卡拉生物群留下了许多大型软体生物化石。它们的身体形态与现代动物很不相同，其中不少类群的演化关系仍在研究中。', fact: '动物的历史早于寒武纪大爆发。', source: 'https://naturalhistory.si.edu/education/teaching-resources/life-science/early-life-earth-animal-origins' },
+    { id: 'cambrian', yearsAgo: 538800000, date: '约 5.388 亿年前起', title: '寒武纪生命大爆发', era: '古生代 · 寒武纪', category: 'life', symbol: '✷', summary: '动物形态快速多样化，复杂海洋食物网形成。', detail: '这里以寒武纪开始作为时间轴入口。所谓“大爆发”是持续数千万年的演化辐射，许多动物类群、硬壳与捕食方式相继发展，并非所有生命同时突然出现。', fact: '寒武纪起点采用 ICS 2024/12 的 538.8 Ma。', source: 'https://naturalhistory.si.edu/education/teaching-resources/life-science/early-life-earth-animal-origins' },
+    { id: 'plants-land', yearsAgo: 470000000, date: '约 4.70 亿年前', title: '植物开始走向陆地', era: '古生代 · 奥陶纪', category: 'life', symbol: '♧', summary: '陆地生态系统从微小的先驱植物开始改变。', detail: '植物登陆是渐进的过程。早期陆生植物较简单，远没有后来的高大森林；化石与分子研究为其年代提供了不同类型的线索，因此这里采用概略时间。', fact: '森林、种子与花，都在更晚的历史中出现。', source: 'https://www.nhm.ac.uk/discover/how-trees-changed-the-world.html' },
+    { id: 'ordovician-ice', yearsAgo: 445000000, date: '约 4.45 亿—4.43 亿年前', title: '晚奥陶世冰川扩张', era: '古生代 · 奥陶纪末', category: 'ice', symbol: '❄', summary: '冈瓦纳大陆上的冰川扩张，海平面明显变化。', detail: '晚奥陶世发生显著冰川作用，并与这一时期的大灭绝相伴。冰盖增长和消退影响了海平面及浅海生物的栖息空间；这里标注的是主要冰盛阶段。', fact: '古老大陆的位置与今天大不相同。', source: 'https://cp.copernicus.org/articles/22/1781/2026/cp-22-1781-2026.html' },
+    { id: 'late-paleozoic-ice', yearsAgo: 340000000, date: '主要阶段约 3.40 亿—2.80 亿年前', title: '晚古生代大冰期', era: '石炭纪—二叠纪', category: 'ice', symbol: '❄', summary: '南方大陆多次被冰盖覆盖，冰量反复变化。', detail: '这是一段跨越石炭纪与二叠纪的大尺度冰室气候时期，内部有多次冰川扩张和退缩。图中标注主要阶段；若计入更早和更晚的区域冰川记录，也常概括为约 3.60 亿—2.60 亿年前。', fact: '热带煤沼森林与高纬度冰盖可以同时存在。', source: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12533023/' },
+    { id: 'permian-extinction', yearsAgo: 251902000, date: '约 2.52 亿年前', title: '二叠纪末大灭绝', era: '古生代与中生代之交', category: 'earth', symbol: '✹', summary: '地球经历已知规模最大的一次生物危机。', detail: '巨大的火山活动与全球环境剧变共同塑造了这场危机。之后的三叠纪，生态系统经历漫长重建，为新的动物群兴起留下空间。', fact: '这一界线也标志着中生代的开始。', source: 'https://www.si.edu/newsdesk/factsheets/david-h-koch-hall-fossils-deep-time' },
+    { id: 'dinosaurs', yearsAgo: 230000000, date: '约 2.30 亿年前', title: '恐龙登场', era: '中生代 · 晚三叠世', category: 'life', symbol: '🦕', summary: '最早一批明确的恐龙化石出现在晚三叠世。', detail: '约 2.30 亿年前的化石群已包含多种可明确识别的恐龙。它们最初并不占据所有陆地生态位，后来才逐渐演化出熟悉的巨大体型与丰富形态。', fact: '“最早发现的化石”可能晚于真正的起源。', source: 'https://www.nhm.ac.uk/discover/where-did-dinosaurs-come-from.html' },
+    { id: 'mammals', yearsAgo: 205000000, date: '约 2.25 亿—2.00 亿年前', title: '早期哺乳动物演化', era: '晚三叠世—早侏罗世', category: 'life', symbol: '◈', summary: '小型哺乳动物及其近亲，已经与恐龙共同生活。', detail: '以摩根齿兽等早期哺乳形类为代表，相关化石约可追溯至 2.05 亿年前；也有研究把具有哺乳类特征的记录推至约 2.25 亿年前。最早时间取决于证据和采用的分类定义。', fact: '哺乳动物的出现，远早于非鸟恐龙的灭绝。', source: 'https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html' },
+    { id: 'early-birds', yearsAgo: 150000000, date: '约 1.50 亿年前', title: '通向鸟类的演化', era: '中生代 · 晚侏罗世', category: 'life', symbol: '⌁', summary: '始祖鸟等带羽恐龙，记录了鸟类演化的过渡。', detail: '约 1.50 亿年前的始祖鸟兼具鸟类与其他恐龙的特征。鸟类起源于兽脚类恐龙；“第一只鸟”很难用一条清晰界线定义，现代鸟类的共同祖先则生活在更晚时期。', fact: '今天的鸟类，是仍然生活在地球上的恐龙。', source: 'https://www.nhm.ac.uk/discover/what-were-the-first-birds-like.html' },
+    { id: 'kpg-extinction', yearsAgo: 66000000, date: '约 6600 万年前', title: '非鸟恐龙时代落幕', era: '白垩纪末—古近纪初', category: 'earth', symbol: '☄', summary: '一次大灭绝改变了生命演化的方向。', detail: '白垩纪末的大灭绝终结了非鸟恐龙，也重塑了海陆生态系统。鸟类幸存下来；早已存在的哺乳动物，在之后的新生代继续演化并占据更多生态位。', fact: '消失的是非鸟恐龙，并不是所有恐龙。', source: 'https://www.nhm.ac.uk/discover/dinosaurs.html' },
+    { id: 'antarctic-ice', yearsAgo: 34000000, date: '约 3400 万年前', title: '南极大冰盖建立', era: '始新世—渐新世之交', category: 'ice', symbol: '❄', summary: '地球进入延续至今的新生代冰室状态。', detail: '始新世与渐新世交替附近，南极大陆的大规模冰盖建立。冰盖此后经历多次变化；这与更晚开始的北半球第四纪冰川旋回，是不同尺度的历史阶段。', fact: '南极的大冰盖，远早于人类出现。', source: 'https://www.antarctica.gov.au/news/2011/nature/' },
+    { id: 'human-lineage', yearsAgo: 7000000, date: '约 700 万—600 万年前', title: '人类谱系的早期阶段', era: '新生代 · 晚中新世', category: 'human', symbol: '♙', summary: '人类演化谱系开始留下早期化石线索。', detail: '人类与黑猩猩拥有更早的共同祖先。此后的人类演化是一棵不断分叉的树，许多类群曾同时存在，并不是从一种动物整齐排列到现代人的阶梯。', fact: '这一节点与“智人出现”相隔数百万年。', source: 'https://humanorigins.si.edu/evidence/human-fossils/species/sahelanthropus-tchadensis' },
+    { id: 'homo', yearsAgo: 2800000, date: '约 280 万年前', title: '人属的早期证据', era: '新生代 · 上新世末', category: 'human', symbol: '♙', summary: '东非化石把人属的已知历史推向约 280 万年前。', detail: '埃塞俄比亚莱迪—杰拉鲁的下颌骨与后续牙齿发现，为早期人属提供证据。碎片化化石可以帮助判断谱系，但未必足以确定具体物种。', fact: '“人属”包含智人以及多个已经灭绝的物种。', source: 'https://news.asu.edu/20250813-science-and-technology-asu-scientists-uncover-new-fossils-and-new-species-ancient-human' },
+    { id: 'quaternary', yearsAgo: 2580000, date: '258 万年前—至今', title: '第四纪冰川旋回', era: '新生代 · 第四纪', category: 'ice', symbol: '❄', summary: '北半球冰盖反复扩张，冰期与间冰期交替。', detail: '第四纪开始于约 258 万年前。这个时期包含很多轮冰期与较温暖的间冰期，不是单独的一次冰期。如今的全新世，是其中一个间冰期。', fact: '我们仍处在存在大规模极地冰盖的地质时代。', source: 'https://www.nps.gov/articles/000/quaternary-period.htm' },
+    { id: 'homo-sapiens', yearsAgo: 300000, date: '约 30 万年前', title: '智人出现', era: '第四纪 · 更新世', category: 'human', symbol: '♙', summary: '我们所属的物种在非洲演化形成。', detail: '已知化石与其他证据将智人的历史追溯至约 30 万年前。现代人的身体特征与行为并非在一个瞬间全部出现，智人也曾与其他人类物种共存。', fact: '所有今天活着的人类，都属于智人。', source: 'https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens' },
+    { id: 'last-interglacial', yearsAgo: 129000, date: '约 12.9 万—11.6 万年前', title: '末次间冰期', era: '第四纪 · 更新世', category: 'ice', symbol: '☀', summary: '上一次主要的温暖间冰期，冰量比冰期显著减少。', detail: '末次间冰期通常指约 12.9 万至 11.6 万年前这一温暖阶段。不同地区的气候变化不一定同步，不能把全球都画成同一天进入或离开间冰期。', fact: '“间冰期”是冰室气候中的较温暖阶段。', source: 'https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/' },
+    { id: 'last-glacial', yearsAgo: 115000, date: '约 11.5 万—1.17 万年前', title: '末次冰期', era: '第四纪 · 晚更新世', category: 'ice', symbol: '❄', summary: '冰盖在漫长的冷暖波动中逐渐发展。', detail: '末次冰期不是一条平直的低温线，内部有多次冷暖变化。其最寒冷、冰量最大的阶段被称为末次盛冰期，只占整个末次冰期的一部分。', fact: '末次冰期 ≠ 末次盛冰期。', source: 'https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/' },
+    { id: 'last-glacial-maximum', yearsAgo: 21000, date: '约 2.3 万—1.9 万年前', title: '末次盛冰期', era: '第四纪 · 晚更新世', category: 'ice', symbol: '❄', summary: '末次冰期的冰盖达到最大规模附近。', detail: '科学比较常以约 2.1 万年前代表末次盛冰期。大量水储存在大陆冰盖中，海平面低于今天；随后进入漫长的退冰过程。', fact: '约 2.1 万年是代表时点，不是仅持续一年的事件。', source: 'https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/' },
+    { id: 'younger-dryas', yearsAgo: 12900, date: '约 1.29 万—1.17 万年前', title: '新仙女木冷事件', era: '第四纪 · 晚更新世', category: 'ice', symbol: '❄', summary: '退冰过程中，北大西洋地区经历了一次显著骤冷。', detail: '这是一段持续约 1200 年的冷事件，北大西洋地区尤为明显。它不是一次新的全球大冰期，各地区的气候响应也不完全相同；之后进入全新世。', fact: '冷事件、大冰期和冰盛期，代表不同的时间尺度。', source: 'https://doi.org/10.1073/pnas.2007869117' },
+    { id: 'holocene', yearsAgo: 11700, date: '约 1.17 万年前—至今', title: '全新世间冰期', era: '第四纪 · 全新世', category: 'ice', symbol: '☀', summary: '末次冰期结束，进入我们生活的温暖阶段。', detail: '全新世开始于距公元 2000 年约 11,700 年的地层界线。作为时间尺度示意，页面将其近似写作 1.17 万年前；南极与格陵兰等地的大冰盖依然存在。', fact: '现在的正式地质年代：显生宙 · 新生代 · 第四纪 · 全新世。', source: 'https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf' },
+    { id: 'present', yearsAgo: 0, date: '此刻', title: '我们所在的一瞬', era: '全新世 · 梅加拉亚期', category: 'human', symbol: '◎', summary: '宇宙历史走到了你正在阅读的这一刻。', detail: '按目前正式的国际地层划分，我们处在全新世的梅加拉亚期。“人类世”可用于讨论人类影响，但并不是本表采用的正式地质世名称。', fact: '把 138 亿年压缩成一天，智人的历史只占最后约两秒。', source: 'https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf' }
+  ],
+  eons: [
+    { id: 'hadean', name: '冥古宙', en: 'HADEAN', start: 4567, end: 4031, color: '#d98765', summary: '从太阳系早期到最古老地壳记录，地球逐渐形成。冥古宙起点采用地层表的 4567 Ma；地球自身年龄约为 4540 Ma。', periods: [] },
+    { id: 'archean', name: '太古宙', en: 'ARCHEAN', start: 4031, end: 2500, color: '#ad80ba', summary: '早期地壳与微生物世界。以下四项是太古宙的“代”，不是“纪”。', periods: [
+      { name: '始太古代', start: 4031, end: 3600, era: '太古宙', detail: '太古宙最早的一个代；开始界线约为 4031 ± 3 Ma。' },
+      { name: '古太古代', start: 3600, end: 3200, era: '太古宙', detail: '这一时期的岩石保存了重要的早期生命证据。' },
+      { name: '中太古代', start: 3200, end: 2800, era: '太古宙', detail: '古老地壳记录着与今天不同的地球环境。' },
+      { name: '新太古代', start: 2800, end: 2500, era: '太古宙', detail: '太古宙的最后阶段，之后进入元古宙。' }
+    ] },
+    { id: 'proterozoic', name: '元古宙', en: 'PROTEROZOIC', start: 2500, end: 538.8, color: '#c09a69', summary: '氧气积累，复杂细胞与多细胞生命演化；末段经历极端冰封与动物早期辐射。', periods: [
+      { name: '成铁纪', start: 2500, end: 2300, era: '古元古代', detail: '大氧化事件开始改变海洋与大气环境。' },
+      { name: '层侵纪', start: 2300, end: 2050, era: '古元古代', detail: '属于古元古代；早期冰川与氧化历史的地质记录集中在这一广阔时期附近。' },
+      { name: '造山纪', start: 2050, end: 1800, era: '古元古代', detail: '古元古代中后期，地球的大陆与海洋继续演化。' },
+      { name: '固结纪', start: 1800, end: 1600, era: '古元古代', detail: '古元古代的最后一个纪。' },
+      { name: '盖层纪', start: 1600, end: 1400, era: '中元古代', detail: '进入中元古代；地球的生命仍以水生微小生物为主。' },
+      { name: '延展纪', start: 1400, end: 1200, era: '中元古代', detail: '中元古代的中间阶段。' },
+      { name: '狭带纪', start: 1200, end: 1000, era: '中元古代', detail: '中元古代的最后一个纪。' },
+      { name: '拉伸纪', start: 1000, end: 720, era: '新元古代', detail: '新元古代开始；位于主要成冰纪冰川事件之前。' },
+      { name: '成冰纪', start: 720, end: 635, era: '新元古代', detail: '包含斯图尔特与马里诺两次主要冰川事件，开始和结束界线采用近似年龄。' },
+      { name: '埃迪卡拉纪', start: 635, end: 538.8, era: '新元古代', detail: '大型软体生物的化石记录增多，随后进入显生宙。' }
+    ] },
+    { id: 'phanerozoic', name: '显生宙', en: 'PHANEROZOIC', start: 538.8, end: 0, color: '#80b0a2', summary: '从寒武纪海洋到今天：古生代、中生代与新生代，构成化石记录丰富的生命历史。', periods: [
+      { name: '寒武纪', start: 538.8, end: 486.85, era: '古生代', detail: '动物类群快速多样化，硬体化石与复杂海洋生态系统更为丰富。' },
+      { name: '奥陶纪', start: 486.85, end: 443.1, era: '古生代', detail: '海洋生物繁盛，早期陆生植物留下记录；末期发生冰川扩张与大灭绝。' },
+      { name: '志留纪', start: 443.1, end: 419.62, era: '古生代', detail: '大灭绝后的海洋生态系统恢复，陆地生态系统逐渐发展。' },
+      { name: '泥盆纪', start: 419.62, end: 358.86, era: '古生代', detail: '鱼类多样化，陆地森林与早期四足脊椎动物相继发展。' },
+      { name: '石炭纪', start: 358.86, end: 298.9, era: '古生代', detail: '广阔热带煤沼森林与南方大陆冰川并存。' },
+      { name: '二叠纪', start: 298.9, end: 251.902, era: '古生代', detail: '晚古生代冰川逐渐消退；结束于一次规模巨大的生物灭绝事件。' },
+      { name: '三叠纪', start: 251.902, end: 201.4, era: '中生代', detail: '大灭绝后的生态重建时期，恐龙与早期哺乳形类出现。' },
+      { name: '侏罗纪', start: 201.4, end: 143.1, era: '中生代', detail: '恐龙继续多样化，带羽的鸟类近亲留下重要化石记录。' },
+      { name: '白垩纪', start: 143.1, end: 66, era: '中生代', detail: '恐龙与开花植物繁盛；结束于非鸟恐龙灭绝的事件。' },
+      { name: '古近纪', start: 66, end: 23.04, era: '新生代', detail: '包括古新世、始新世和渐新世；哺乳动物继续辐射，南极大冰盖建立。' },
+      { name: '新近纪', start: 23.04, end: 2.58, era: '新生代', detail: '包括中新世和上新世；人类演化谱系的早期记录出现。' },
+      { name: '第四纪', start: 2.58, end: 0, era: '新生代', detail: '包括更新世和全新世。冰期与间冰期交替，智人出现；我们生活在全新世。' }
+    ] }
+  ],
+  sources: [
+    { title: 'ICS · 国际年代地层表', url: 'https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf', note: '地质年代界线采用 v2024/12。Ma 表示百万年前；数值年龄可随测年研究修订。' },
+    { title: 'NASA · 宇宙概览', url: 'https://science.nasa.gov/universe/overview/', note: '宇宙年龄、早期膨胀与原子形成。' },
+    { title: 'USGS · 地球的年龄', url: 'https://pubs.usgs.gov/gip/geotime/age.html', note: '地球年龄约 45.4 亿年及其测年依据。' },
+    { title: 'NASA · 月球的形成', url: 'https://science.nasa.gov/moon/formation/', note: '月球形成模型与早期太阳系。' },
+    { title: 'Smithsonian · 地球早期生命', url: 'https://naturalhistory.si.edu/education/teaching-resources/life-science/early-life-earth-animal-origins', note: '微生物证据、埃迪卡拉生物群与寒武纪演化；年代界线另以 ICS 为准。' },
+    { title: '英国自然历史博物馆 · 恐龙起源', url: 'https://www.nhm.ac.uk/discover/where-did-dinosaurs-come-from.html', note: '约 2.30 亿年前的明确恐龙化石记录。' },
+    { title: '英国自然历史博物馆 · 早期哺乳动物', url: 'https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html', note: '早期哺乳动物及其近亲；最早时间受分类定义与证据解释影响。' },
+    { title: 'Smithsonian · 智人', url: 'https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens', note: '智人约 30 万年前在非洲演化形成。' },
+    { title: 'Science Advances · 雪球地球综述', url: 'https://doi.org/10.1126/sciadv.1600983', note: '斯图尔特与马里诺冰川事件及其地质证据。' },
+    { title: 'IPCC AR6 · 古气候与地球气候变化', url: 'https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/', note: '末次间冰期、末次盛冰期及气候背景。' },
+    { title: 'NPS · 第四纪', url: 'https://www.nps.gov/articles/000/quaternary-period.htm', note: '第四纪的起点和冰川旋回。' }
+  ]
+};

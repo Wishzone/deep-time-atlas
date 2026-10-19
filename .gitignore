@@ -1,0 +1,16 @@
+# Generated downloads; published through GitHub Releases.
+/release/
+/时间纪.html
+/时间纪-网页与源码.zip
+
+# Local QA captures and archived iterations.
+/.local/
+/*.png
+
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db

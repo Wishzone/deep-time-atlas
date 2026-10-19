@@ -1,0 +1,24 @@
+.recent-climate.climate-scale{display:block;--climate-label-width:225px;--climate-duration-width:92px;--climate-gap:24px}
+.climate-scale-caption{font-size:11px;color:#7696a6;margin:0 0 27px;line-height:1.9}
+.climate-scale-axis,.climate-scale-row{display:grid;grid-template-columns:var(--climate-label-width) minmax(0,1fr) var(--climate-duration-width);column-gap:var(--climate-gap)}
+.climate-scale-axis{align-items:end;font-size:9px;color:#6f92a3;margin-bottom:12px;padding:0 16px;border-left:2px solid transparent;border-right:2px solid transparent}
+.climate-axis-ticks{position:relative;height:22px;border-bottom:1px solid #42687a70}
+.climate-axis-tick{position:absolute;bottom:7px;white-space:nowrap;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.climate-axis-tick.first{transform:none}.climate-axis-tick.last{transform:translateX(-100%)}
+.climate-axis-duration{text-align:right;padding-bottom:7px}.climate-axis-label{padding-bottom:7px}
+.climate-scale-rows{border-top:1px solid #7299aa20}
+.climate-scale-row{width:100%;min-height:80px;padding:15px 16px;text-align:left;align-items:center;border-bottom:1px solid #7299aa20;border-left:2px solid transparent;border-right:2px solid transparent;border-radius:0;background:#0a131b20;position:relative}
+.climate-scale-row:hover{background:#172b363e;color:inherit}.climate-scale-row.active{background:#182e3c70;border-left-color:#9ac9d5}
+.climate-scale-row:focus-visible{outline:2px solid #aed7df;outline-offset:2px;z-index:1}
+.climate-row-label{display:block;min-width:0}.climate-row-label strong{display:block;font-size:12px;line-height:1.6;font-weight:500;color:#bdd6df}.climate-row-label small{display:block;font-size:10px;color:#7599aa;margin-top:5px}
+.climate-row-track{height:48px;position:relative;display:block;background:#8bbacf03}
+.climate-track-grid{position:absolute;top:0;bottom:0;width:1px;background:#7197a51c;pointer-events:none}
+.climate-interval{display:block;position:absolute;top:17px;height:14px;background:linear-gradient(90deg,#4c8fa9,#90c9dd);box-shadow:0 0 14px #65bdd918;border-radius:1px}
+.climate-interval.warm{background:linear-gradient(90deg,#8eab90,#c2d5a4);box-shadow:0 0 14px #adc69715}
+.climate-row-duration{text-align:right;font-size:10px;color:#8eafbb;font-variant-numeric:tabular-nums;white-space:nowrap}
+.climate-scale-row.active .climate-row-label strong,.climate-scale-row.active .climate-row-duration{color:#dfebea}
+.climate-scale-detail{padding:22px 24px;margin-top:18px;border:1px solid #7699a522;border-radius:4px;background:#0b141b60;min-height:130px}
+.climate-detail-heading{display:flex;align-items:center;gap:14px}.climate-detail-kicker{font-size:9px;color:#618697;letter-spacing:1px}.climate-detail-heading strong{font-size:12px;font-weight:500;color:#bcd3dd}
+.climate-scale-detail p{font-size:12px;color:#88a3b0;line-height:2;margin:10px 0 8px}.climate-detail-source{font-size:10px;color:#7da5b8;border-bottom:1px solid #6d93a248}.climate-detail-source:hover{color:#c5e5ee}
+@media(max-width:1000px){.recent-climate.climate-scale{--climate-label-width:190px;--climate-duration-width:76px;--climate-gap:16px}.climate-row-label strong{font-size:11px}.climate-axis-tick.secondary{display:none}}
+@media(max-width:650px){.recent-climate.climate-scale{--climate-gap:0}.climate-scale-caption{font-size:10px;margin-bottom:23px}.climate-scale-axis{grid-template-columns:minmax(0,1fr);padding:0 12px;margin-bottom:0}.climate-axis-label,.climate-axis-duration{display:none}.climate-axis-ticks{height:26px}.climate-axis-tick{font-size:8px}.climate-scale-row{grid-template-columns:minmax(0,1fr) auto;row-gap:2px;padding:15px 12px 8px;min-height:111px}.climate-row-label{grid-column:1;grid-row:1}.climate-row-label strong{font-size:12px}.climate-row-label small{font-size:9px;margin-top:4px}.climate-row-duration{grid-column:2;grid-row:1;padding-left:12px;font-size:10px}.climate-row-track{grid-column:1/-1;grid-row:2;height:39px}.climate-interval{top:12px;height:14px}.climate-scale-detail{padding:18px;margin-top:16px;min-height:170px}.climate-detail-heading{gap:7px;align-items:flex-start;flex-direction:column}.climate-scale-detail p{font-size:12px}}
